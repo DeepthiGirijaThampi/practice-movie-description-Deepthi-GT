@@ -1,0 +1,15 @@
+# Environment variables
+.env
+*.env
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+
+# Build files
+target/
+*.class
+
+# Application properties with secrets
+application-local.properties
